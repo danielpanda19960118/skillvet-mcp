@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Vet agent skills before install: risk score, permission inventory, allowlist policy, SARIF.",
+  "name": "io.github.danielpanda19960118/skillvet-mcp",
+  "packages": [
+    {
+      "identifier": "skillvet-mcp-server",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/danielpanda19960118/skillvet-mcp"
+  },
+  "title": "SkillVet Skill Supply-Chain Scanner",
+  "version": "1.0.0",
+  "websiteUrl": "https://skillvet-demo.pages.dev/"
+}
